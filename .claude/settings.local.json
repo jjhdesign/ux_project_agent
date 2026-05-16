@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk ls *)",
+      "Bash(pip --version)",
+      "Bash(rtk pip *)",
+      "Bash(python -m venv .venv)",
+      "Bash(.venv/Scripts/pip install *)",
+      "Bash(pkill -f streamlit)",
+      "Bash(PYTHONPATH=\"c:/Users/정재현/Desktop/dev/ax-project\" nohup \".venv/Scripts/streamlit.exe\" run app/main.py --server.port 8501 --server.headless true)",
+      "Bash(rtk read *)"
+    ]
+  }
+}
