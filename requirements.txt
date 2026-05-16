@@ -6,3 +6,4 @@ tavily-python
 streamlit
 openai
 python-dotenv
+pypdf
